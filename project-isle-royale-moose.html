@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where moose are recorded on Isle Royale – Takudzwa Wilson Muzavazi</title>
+<meta name="description" content="Spatial distribution of moose on Isle Royale, 2002–2026: kernel density, habitat composition and shoreline proximity analysed with Python and ArcGIS Pro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Takudzwa Wilson Muzavazi<small>GIS &amp; Remote Sensing</small></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <div class="has-menu">
+        <button class="menu-parent" type="button" aria-expanded="false">About <span aria-hidden="true">▾</span></button>
+        <div class="submenu">
+          <a href="about.html">Quick bio</a>
+          <a href="cv.html">CV</a>
+        </div>
+      </div>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a class="cta" href="contact.html">Get in touch</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="banner" style="background-image: linear-gradient(to bottom, rgba(20,32,40,0.62), rgba(20,32,40,0.5) 45%, rgba(20,32,40,0.92)), url('images/pine-forest-poster.jpg')">
+  <div class="wrap">
+    <a class="back" href="projects.html">← All projects</a>
+    <p class="cat">Spatial ecology · Wildlife distribution</p>
+    <h1 class="project-title">Where moose are recorded on Isle Royale</h1>
+    <p class="meta"><span>Isle Royale National Park, Michigan</span><span>2026</span></p>
+  </div>
+</section>
+
+<section class="section project-section">
+  <div class="wrap">
+    <figure class="plate">
+      <a href="images/projects/moose-kde.webp" target="_blank" rel="noopener"><img src="images/projects/moose-kde.webp" alt="Kernel density map of mean moose counts across Isle Royale, 2002 to 2026"></a>
+      <figcaption>Spatial distribution of mean moose counts on Isle Royale, 2002–2026 (kernel density)</figcaption>
+    </figure>
+    <div class="project-body">
+      <div class="project-text">
+        <p class="label">Key finding</p>
+        <p class="project-lede">Survey plots closer to the Lake Superior shoreline recorded more moose (r = −0.35, p &lt; 0.001), and plots with more deciduous forest had lower observed moose density (r = −0.49).</p>
+        <p class="label">About this project</p>
+        <p>Isle Royale is home to the world’s longest continuous study of a predator–prey system: researchers have followed its wolves and moose since 1958 through the Wolf–Moose Project at Michigan Technological University. This project asks where on the island moose are most often recorded.</p>
+        <p>Using aerial survey observations from 91 survey plots between 2002 and 2026, I used Python and ArcGIS Pro to map moose distribution and explore how observed moose density relates to forest habitat and distance from the shoreline.</p>
+        <p class="label">Objectives</p>
+        <ul class="mlist">
+          <li>Map the spatial distribution of mean recorded moose counts on Isle Royale, 2002–2026.</li>
+          <li>Examine the relationship between habitat composition and mean observed moose density across the 91 survey plots.</li>
+          <li>Assess whether mean observed moose density varies with distance from the Lake Superior shoreline.</li>
+        </ul>
+        <p class="label">Method</p>
+        <p>I used Python with ArcPy in ArcGIS Pro to calculate mean recorded moose counts and observed density (moose/km²) for each survey plot, create a kernel density map, summarize habitat composition within plots, and measure the distance from plot centers to the shoreline. Mean counts kept recorded zeros and excluded years a plot was not surveyed. Final map layouts were designed and exported in ArcGIS Pro.</p>
+      </div>
+      <aside class="facts">
+        <dl>
+          <div><dt class="label">Location</dt><dd>Isle Royale National Park, Michigan</dd></div>
+          <div><dt class="label">Date</dt><dd>2026</dd></div>
+          <div><dt class="label">Software</dt><dd>ArcGIS Pro, Python, ArcPy</dd></div>
+          <div><dt class="label">Methods and data</dt><dd><ul class="tags"><li>Kernel density</li><li>Habitat composition</li><li>Shoreline proximity</li><li>Correlation analysis</li><li>NLCD land cover</li><li>Aerial survey data</li></ul></dd></div>
+          <div><dt class="label">Spatial reference</dt><dd>NAD 1983 UTM Zone 16N</dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <div class="mresults">
+      <h2>Where moose concentrate</h2>
+      <p>The kernel density map shows an uneven distribution of observed moose counts. Higher concentrations appear along parts of the shoreline, especially in the southwest and northeast, with more hotspots along the southern shore. Much of the central interior shows lower concentrations.</p>
+
+      <h2>Deciduous forest and moose density</h2>
+    <figure class="plate">
+      <a href="images/projects/moose-deciduous.webp" target="_blank" rel="noopener"><img src="images/projects/moose-deciduous.webp" alt="Map of deciduous forest cover in survey plots with circles sized by observed moose density" loading="lazy"></a>
+      <figcaption>Deciduous forest cover (green) in relation to mean observed moose density (red circles) on Isle Royale</figcaption>
+    </figure>
+      <p>Green shading shows the percentage of deciduous forest in each survey plot, and red circles show observed moose density (moose/km²). Plots with the heaviest deciduous cover, mostly in the island interior, tend to carry the smallest circles.</p>
+
+      <h2>Habitat composition of the survey plots</h2>
+    <figure class="plate">
+      <a href="images/projects/moose-habitat-composition.webp" target="_blank" rel="noopener"><img src="images/projects/moose-habitat-composition.webp" alt="Bar chart of the mean share of each habitat type across the 91 survey plots" loading="lazy"></a>
+      <figcaption>Mean share of each habitat type across the 91 moose survey plots</figcaption>
+    </figure>
+      <p>High-quality conifer forest makes up the largest average share of the plots (about 30%), followed by mixed forest (21%) and deciduous forest (19%). Cedar swamps and other wetlands also contribute, while open habitat and inland water are small.</p>
+
+      <h2>Habitat and moose density</h2>
+    <figure class="plate">
+      <a href="images/projects/moose-habitat-density.webp" target="_blank" rel="noopener"><img src="images/projects/moose-habitat-density.webp" alt="Eight scatter plots of habitat percentage against observed moose density with trend lines" loading="lazy"></a>
+      <figcaption>Habitat composition against observed moose density for eight habitat types (each point is a survey plot)</figcaption>
+    </figure>
+      <p>Deciduous forest has the strongest relationship with moose density: a moderate negative correlation (r = −0.49, R² = 0.24), so plots with more deciduous cover generally have lower observed density. High-quality conifer (r = 0.28) and mixed forest (r = 0.20) show weak positive relationships. Cedar swamp, other wetland, open habitat and inland water show little or no linear relationship.</p>
+
+      <h2>Distance from the shoreline</h2>
+    <figure class="plate">
+      <a href="images/projects/moose-shoreline.webp" target="_blank" rel="noopener"><img src="images/projects/moose-shoreline.webp" alt="Scatter plot of distance to shoreline against mean annual moose count with a downward trend line" loading="lazy"></a>
+      <figcaption>Distance to shoreline against mean annual moose count (n = 91)</figcaption>
+    </figure>
+      <p>Distance from the shoreline has a moderate negative correlation with mean annual moose observations (r = −0.351, R² = 0.123, p = 0.0006). Plots near the shore generally recorded more moose; plots farther inland recorded fewer. Shoreline distance explains about 12% of the variation, so other environmental factors also shape the pattern.</p>
+
+      <h2>Strengths and limitations</h2>
+      <div class="mcols">
+        <div>
+          <p class="label">Strengths</p>
+          <ul class="mlist">
+            <li>25 years of survey observations reveal long-term spatial patterns.</li>
+            <li>Python automates the calculations and makes the workflow repeatable.</li>
+            <li>Density in moose/km² allows comparison between plots of different sizes.</li>
+            <li>Combining observations, habitat and shoreline distance helps explore ecological relationships.</li>
+          </ul>
+        </div>
+        <div>
+          <p class="label">Limitations</p>
+          <ul class="mlist">
+            <li>Averaging across years can hide seasonal and annual changes.</li>
+            <li>Observed counts depend on survey coverage and how readily moose were detected.</li>
+            <li>Kernel density results depend on plot spacing and the chosen smoothing distance.</li>
+            <li>Plot-level associations cannot establish cause and effect or show which habitats individual moose used.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Data</h2>
+      <ul class="mlist">
+        <li><b>Moose survey data (2002–2026):</b> observation records from 91 survey plots, Michigan Tech Wolf–Moose Project geodatabase.</li>
+        <li><b>Land cover (NLCD):</b> dataset prepared by Courtney King, Michigan Tech College of Forest Resources and Environmental Science, used to calculate habitat percentages within each plot.</li>
+        <li><b>Island boundary and shoreline:</b> Wolf–Moose Project geodatabase, used to define the study area and measure plot-to-shoreline distances.</li>
+      </ul>
+    </div>
+
+    <nav class="pn-row" aria-label="More projects">
+      <a class="pn pn-previous" href="project-mt-st-helens.html">
+        <img src="images/projects/mt-st-helens-thumb.jpg" alt="" loading="lazy">
+        <span class="pn-text"><span class="label">← Previous project</span><span class="pn-title">Mount St. Helens, before the eruption to today</span><span class="pn-cat">Remote sensing · Landscape change</span></span>
+      </a>
+      <a class="pn pn-next" href="project-rim-fire-severity.html">
+        <img src="images/projects/rim-fire-severity-thumb.jpg" alt="" loading="lazy">
+        <span class="pn-text"><span class="label">→ Next project</span><span class="pn-title">Rim Fire burn severity</span><span class="pn-cat">Remote sensing · Fire ecology</span></span>
+      </a>
+    </nav>
+  </div>
+</section>
+<style>
+.mlist { margin: 0 0 1rem; padding-left: 1.1rem; color: var(--mist); line-height: 1.65; max-width: 62ch; }
+.mlist li { margin-bottom: 0.35rem; }
+.mlist b { color: var(--glacier); font-weight: 600; }
+.mresults { margin-top: clamp(2rem, 5vw, 3.5rem); }
+.mresults h2 { margin: clamp(2rem, 4vw, 3rem) 0 1rem; font-family: var(--display); font-weight: 650; font-size: clamp(1.35rem, 2.4vw, 1.8rem); line-height: 1.2; }
+.mresults > p { margin: 0 0 1rem; max-width: 70ch; color: var(--mist); line-height: 1.7; }
+.mcols { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 2.5rem; }
+@media (max-width: 760px) { .mcols { grid-template-columns: 1fr; } }
+</style>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Takudzwa Wilson Muzavazi · <span id="year">2026</span></p>
+    <ul class="socials">
+      <li><a href="mailto:twmuzava@mtu.edu" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg><span class="sr-only">Email</span></a></li>
+      <li><a href="https://www.linkedin.com/in/wilsonmuzavazi/" target="_blank" rel="noopener" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.4V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.5-2.25 3.1V21H9z"/></svg><span class="sr-only">LinkedIn</span></a></li>
+      <li><a href="tel:+19063199894" title="Phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span class="sr-only">Phone</span></a></li>
+    </ul>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.querySelector('.menu-btn'), nav = document.getElementById('nav');
+  btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+  });
+  document.querySelectorAll('.menu-parent').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var open = b.parentElement.classList.toggle('open');
+      b.setAttribute('aria-expanded', open);
+    });
+  });
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('.has-menu.open').forEach(function (m) {
+      if (!m.contains(e.target)) { m.classList.remove('open'); m.querySelector('.menu-parent').setAttribute('aria-expanded', 'false'); }
+    });
+  });
+  var y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
+  var copy = document.querySelector('.copy');
+  if (copy) copy.addEventListener('click', function () {
+    var done = function () { copy.textContent = 'Copied'; setTimeout(function () { copy.textContent = 'Copy'; }, 2000); };
+    try { navigator.clipboard.writeText(copy.dataset.copy).then(done, function () {}); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>
